@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/03oxzkc8nx8uq.js"
+3:"/_next/static/chunks/08kz7aa1-vs83.js"
+4:I[10693,["$2","$3"],"Preloader"]
+5:I[68541,["$2","$3"],"SmoothScroll"]
+6:I[73228,["$2","$3"],"Reveals"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[40275,["$2","$3"],"Cursor"]
+10:I[97367,["$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2","$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+:HL["/_next/static/chunks/2gf01othrgbag.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:4:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:4:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:4:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:4:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2gf01othrgbag.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/03oxzkc8nx8uq.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/08kz7aa1-vs83.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}],["$","link",null,{"rel":"preconnect","href":"https://images.unsplash.com"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"name\":\"Lamor Office\",\"description\":\"Lamor Office — внешний production-отдел для дизайнеров интерьера и студий. 3D-визуализация, 3D-туры, рабочие чертежи, сметы и спецификации. Работаем удалённо по всему Казахстану.\",\"url\":\"https://lamor-office.kz\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"Kazakhstan\"},\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Услуги\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"3D-визуализация интерьеров\"},\"price\":\"2500\",\"priceCurrency\":\"KZT\",\"description\":\"за м²\"},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"3D-туры\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Рабочие чертежи\"},\"price\":\"1500\",\"priceCurrency\":\"KZT\",\"description\":\"за м²\"},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Сметы и спецификации\"}}]}}"}}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Перейти к содержанию"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L9",null,{}],["$","div",null,{"className":"grain","aria-hidden":"true"}]]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1d1c1a"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lamor Office — внешний production-отдел для дизайнеров интерьера"}],["$","meta","1",{"name":"description","content":"Lamor Office — внешний production-отдел для дизайнеров интерьера и студий. 3D-визуализация, 3D-туры, рабочие чертежи, сметы и спецификации. Работаем удалённо по всему Казахстану."}],["$","meta","2",{"name":"keywords","content":"3D-визуализация интерьера,рабочие чертежи,3D-тур,сметы и спецификации,аутсорс для дизайнеров интерьера,визуализация Казахстан,Алматы,Астана"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://lamor-office.kz/"}],["$","meta","5",{"property":"og:title","content":"Lamor Office — внешний production-отдел для дизайнеров интерьера"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$b"}},"a":"$@2a","u":"$@2b","b":"8jQWKbtvqJLDQZAYYAZdz"}
+2c:I[27201,["$2","$3"],"IconMark"]
+12:null
+18:["$","meta","6",{"property":"og:description","content":"Lamor Office — внешний production-отдел для дизайнеров интерьера и студий. 3D-визуализация, 3D-туры, рабочие чертежи, сметы и спецификации. Работаем удалённо по всему Казахстану."}]
+19:["$","meta","7",{"property":"og:site_name","content":"Lamor Office"}]
+1a:["$","meta","8",{"property":"og:locale","content":"ru_KZ"}]
+1b:["$","meta","9",{"property":"og:image","content":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1200&h=630"}]
+1c:["$","meta","10",{"property":"og:image:width","content":"1200"}]
+1d:["$","meta","11",{"property":"og:image:height","content":"630"}]
+1e:["$","meta","12",{"property":"og:image:alt","content":"Современная гостиная с тёплым деревом и мягким дневным светом"}]
+1f:["$","meta","13",{"property":"og:type","content":"website"}]
+20:["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","15",{"name":"twitter:title","content":"Lamor Office — внешний production-отдел для дизайнеров интерьера"}]
+22:["$","meta","16",{"name":"twitter:description","content":"Lamor Office — внешний production-отдел для дизайнеров интерьера и студий. 3D-визуализация, 3D-туры, рабочие чертежи, сметы и спецификации. Работаем удалённо по всему Казахстану."}]
+23:["$","meta","17",{"name":"twitter:image","content":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1200&h=630"}]
+24:["$","meta","18",{"name":"twitter:image:alt","content":"Современная гостиная с тёплым деревом и мягким дневным светом"}]
+25:["$","meta","19",{"name":"twitter:image:width","content":"1200"}]
+26:["$","meta","20",{"name":"twitter:image:height","content":"630"}]
+27:["$","link","21",{"rel":"icon","href":"/icon.svg?icon.1o8kep6h90oqb.svg","sizes":"any","type":"image/svg+xml"}]
+28:["$","$L2c","22",{}]
+b:300
+2b:true
+b:C
+2a:0
+d:"$undefined"
+a:"$undefined"
+29:"$undefined"
+13:"$undefined"

@@ -5,7 +5,7 @@ import path from "node:path";
 import zlib from "node:zlib";
 
 const root = path.resolve("out");
-const target = path.resolve("deploy/lamor-office-site.zip");
+const target = path.resolve("deploy/site-v2.zip");
 
 const crcTable = new Uint32Array(256).map((_, n) => {
   let c = n;
